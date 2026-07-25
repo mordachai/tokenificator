@@ -2,6 +2,9 @@
 
 Turn portrait images into Foundry VTT-ready tokens — fully offline, no subscriptions, no uploads.
 
+<img width="1515" alt="image" src="https://github.com/user-attachments/assets/c369fe53-8bbe-43d4-a9b6-920cbcc1331b" />
+
+
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License](https://img.shields.io/badge/license-MIT-green)
 
 ---
